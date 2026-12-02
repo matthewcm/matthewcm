@@ -1,6 +1,6 @@
 ### Hi, I'm Matt 👋
 
-Tech lead and product owner for a web trading platform. I lead a small full-stack team and work across
+Engineering Lead working across
 **TypeScript, React and Node.js**, these days with a focus on platform engineering and bringing AI into
 delivery without losing the guardrails.
 
